@@ -8,7 +8,7 @@ The study tests whether deep neural networks can identify the generator paramete
 
 **Publication status:** submitted to *Journal on Advances in Signal Processing* (Springer Nature; formerly *EURASIP Journal on Advances in Signal Processing*). The citation will be added after publication.
 
-**Authors:** Konstantyn Vasiuta, Ivan Kazmirov, Uliana Zbezhkhovska — Ivan Kozhedub Kharkiv National Air Force University, Kharkiv, Ukraine.
+**Authors:** Kostiantyn Vasiuta, Ivan Kazmirov, Uliana Zbezhkhovska — Ivan Kozhedub Kharkiv National Air Force University, Kharkiv, Ukraine.
 Corresponding author: Ivan Kazmirov (i.v.kazmirov@gmail.com).
 
 ## Repository structure
