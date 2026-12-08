@@ -4,7 +4,7 @@ title: "Classification of Chaotic Signals Using Deep Neural Networks Under Uncer
 type: software
 version: "1.0.0"
 date-released: "2026-12-08"
-doi: 10.5281/zenodo.24987765
+doi: 10.5281/zenodo.24987765 
 license: MIT
 authors:
   - family-names: Vasiuta
