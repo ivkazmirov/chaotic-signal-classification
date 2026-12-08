@@ -1,0 +1,14 @@
+# generated datasets, trained models and run outputs
+lpi_results*/
+*.npz
+*.pth
+*.pt
+*.tmp
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
