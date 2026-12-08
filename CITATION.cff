@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata below."
+title: "Classification of Chaotic Signals Using Deep Neural Networks Under Uncertain Initial Conditions and Composite Interference: code and results"
+type: software
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+authors:
+  - family-names: Vasiuta
+    given-names: Konstantyn
+    affiliation: "Ivan Kozhedub Kharkiv National Air Force University"
+  - family-names: Kazmirov
+    given-names: Ivan
+    email: i.v.kazmirov@gmail.com
+    affiliation: "Ivan Kozhedub Kharkiv National Air Force University"
+  - family-names: Zbezhkhovska
+    given-names: Uliana
+    affiliation: "Ivan Kozhedub Kharkiv National Air Force University"
+keywords:
+  - chaotic signals
+  - signal classification
+  - deep learning
+  - Chua system
+  - logistic map
+  - interference
