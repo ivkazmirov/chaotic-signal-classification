@@ -1,5 +1,7 @@
 # Classification of Chaotic Signals Using Deep Neural Networks Under Uncertain Initial Conditions and Composite Interference
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24987765.svg)](https://doi.org/10.5281/zenodo.24987765)
+
 Code, summary results and figures for the article of the same title.
 
 The study tests whether deep neural networks can identify the generator parameter of a chaotic signal when the initial conditions of each test realization are unknown. Signals from 100 classes of a modified Chua system differ in one parameter (α ∈ [8.5, 11.2]) and pass through k ∈ {0, 5, 10, 15, 20} iterations of the logistic map. They are classified in additive white Gaussian noise and in a composite-interference model (correlated thermal noise, impulsive noise and narrowband interference). A recurrent network (GRU), a one-dimensional convolutional network (1D-CNN) and a spectrogram-based residual network (ChaosResNet-L) are compared with a feature-based linear discriminant analysis (LDA) classifier and correlation receivers on the same test signals, with exact McNemar tests and Holm correction.
@@ -108,4 +110,6 @@ The code is released under the MIT License (see `LICENSE`). The figures and resu
 
 ## How to cite
 
-The citation of the article will be added after publication. Until then, please cite this repository using the metadata in `CITATION.cff` (GitHub: “Cite this repository”).
+The citation of the article will be added after publication. Until then, please cite the archived code:
+
+Vasiuta K., Kazmirov I., Zbezhkhovska U. Classification of Chaotic Signals Using Deep Neural Networks Under Uncertain Initial Conditions and Composite Interference: code and results (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24987765
