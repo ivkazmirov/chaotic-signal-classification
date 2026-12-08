@@ -1,0 +1,12 @@
+{
+  "title": "Classification of Chaotic Signals Using Deep Neural Networks Under Uncertain Initial Conditions and Composite Interference: code and results",
+  "upload_type": "software",
+  "description": "Code, summary results and figures for the article of the same title. Signals from 100 classes of a modified Chua system, differing in one generator parameter and passed through k iterations of the logistic map, are classified with unknown initial conditions in white noise and composite interference. GRU, 1D-CNN and a spectrogram-based residual network are compared with LDA and correlation receivers on the same test signals. Includes the main experiment (dataset generation, training, evaluation, statistics, figures and correctness tests), an independent re-implementation used as a robustness check, and the summary results. Generated datasets and trained models are not included; the datasets are regenerated from a fixed seed and can be verified with the supplied SHA-256 checksums.",
+  "creators": [
+    {"name": "Vasiuta, Konstantyn", "affiliation": "Ivan Kozhedub Kharkiv National Air Force University"},
+    {"name": "Kazmirov, Ivan", "affiliation": "Ivan Kozhedub Kharkiv National Air Force University"},
+    {"name": "Zbezhkhovska, Uliana", "affiliation": "Ivan Kozhedub Kharkiv National Air Force University"}
+  ],
+  "license": "MIT",
+  "keywords": ["chaotic signals", "signal classification", "deep learning", "Chua system", "logistic map", "interference", "initial conditions"]
+}
